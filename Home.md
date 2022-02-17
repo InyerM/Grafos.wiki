@@ -52,7 +52,7 @@ Teniendo en cuenta el grafo que se creo anteriormente, estos serían los respect
 
 ![image](https://user-images.githubusercontent.com/81336145/154546097-3f7a0a79-595c-4623-91de-b3be5f7041f1.png)
 
-### Conclusión
+## Conclusión
 
 En conclusión, este proyecto fue realizado para satisfacer las necesidades de realizar algunos recorridos de grafos aprendidos en el curso de estructura de datos, cualquier dato, opinión y crítica constructiva, será muy importante para mí, gracias.
 
