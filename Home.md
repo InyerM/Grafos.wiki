@@ -26,7 +26,7 @@ En el proyecto, tenemos los siguientes cuatro recorridos:
 
 ![image](https://user-images.githubusercontent.com/81336145/154531597-d04744c3-f899-42b5-9de1-2bbb01af340a.png)
 
-## Recorridos
+## Resultados de los recorridos
 Teniendo en cuenta el grafo que se creo anteriormente, estos serían los respectivos recorridos.
 
 ![image](https://user-images.githubusercontent.com/81336145/154532798-78691cff-fbe7-4926-90b2-8554220f2d18.png)
@@ -36,23 +36,23 @@ Teniendo en cuenta el grafo que se creo anteriormente, estos serían los respect
 ![image](https://user-images.githubusercontent.com/81336145/154532935-ddf54383-9145-4ad4-abf4-5f106dc90576.png)
 ![image](https://user-images.githubusercontent.com/81336145/154532960-a504cd92-134a-45c7-8979-7639fd85962d.png)
 
-## DFS
+### DFS
 
 ![image](https://user-images.githubusercontent.com/81336145/154533182-101d1e02-4099-4017-9b76-b9c6a4215db5.png)
 ![image](https://user-images.githubusercontent.com/81336145/154533201-fcf88434-65f2-47de-8519-07c6dab42312.png)
 
 
-## Dijkstra
+### Dijkstra
 
 ![image](https://user-images.githubusercontent.com/81336145/154533563-ac932ccd-3d19-414e-a70c-0dd2b549677f.png)
 ![image](https://user-images.githubusercontent.com/81336145/154545999-64656cfa-533d-4440-8280-590a70555b0e.png)
 ![image](https://user-images.githubusercontent.com/81336145/154533620-157adb5d-966d-4af5-8720-ae547dfbb7bc.png)
 
-## Kruskal
+### Kruskal
 
 ![image](https://user-images.githubusercontent.com/81336145/154546097-3f7a0a79-595c-4623-91de-b3be5f7041f1.png)
 
-## Conclusión
+### Conclusión
 
 En conclusión, este proyecto fue realizado para satisfacer las necesidades de realizar algunos recorridos de grafos aprendidos en el curso de estructura de datos, cualquier dato, opinión y crítica constructiva, será muy importante para mí, gracias.
 
